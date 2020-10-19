@@ -2,4 +2,5 @@
 
 ATmega328 arduino (Uno, Nano, Pro Mini, etc.) IR PIN = INT1 PD3 (see pinout for your particular board)
 
+Typical 940nm IR led
 Resistor 100Ohm for 5v boards
